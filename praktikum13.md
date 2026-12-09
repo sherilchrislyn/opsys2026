@@ -50,4 +50,5 @@ echo "Matriklinumber: $matriklinumber"
 Käsk `read` salvestab kasutaja sisestatud väärtuse muutujasse ning käsk `echo` väljastab selle ekraanile.
 
 Skripti käivitamise tulemus:
-<img width="1710" height="1107" alt="Screenshot 2026-12-09 at 21 46 05" src="https://github.com/user-attachments/assets/f274fbc4-aaa0-4c36-a0e5-ca378c714758" />
+![Ülesanne 13-3](screenshots/Screenshot%202026-12-09%20at%2021.46.05.png)
+
