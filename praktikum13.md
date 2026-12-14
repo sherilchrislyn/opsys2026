@@ -52,5 +52,23 @@ Käsk `read` salvestab kasutaja sisestatud väärtuse muutujasse ning käsk `ech
 Skripti käivitamise tulemus:
 ![Ülesanne 13-3](screenshots/Screenshot%202026-12-09%20at%2021.46.05.png)
 ## Ülesanne 13-4
-![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2019.57.28.png)
+## Ülesanne 13-4
+
+Skript muudab aktiivses kataloogis olevate failide laiendeid. Vana ja uus faililaiend antakse käsurea argumentidena.
+
+```bash
+#!/bin/bash
+
+for fail in *"$1"
+do
+    if [ -f "$fail" ]; then
+        mv -n -- "$fail" "${fail/%$1/$2}"
+    fi
+done
+```
+
+**Skripti käivitamise tulemus:**
+
+![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2020.07.33.png)
+
 
