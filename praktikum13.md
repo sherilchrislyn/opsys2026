@@ -7,7 +7,7 @@ Lõin skripti esimene.sh, mis väljastab tervituse.
 echo "Tere, tali!!"
 ```
 
-Andsin failile käivitamisõiguse käsuga `chmod 700 esimene.sh` ning käivitasin skripti käsuga `./esimene.sh`.
+Andsin failile käivitamisõiguse käsuga "chmod 700 esimene.sh" ning käivitasin skripti käsuga `./esimene.sh`.
 
 ## Ülesanne 13-2
 
@@ -47,7 +47,7 @@ echo "Eriala: $eriala"
 echo "Matriklinumber: $matriklinumber"
 ```
 
-Käsk `read` salvestab kasutaja sisestatud väärtuse muutujasse ning käsk `echo` väljastab selle ekraanile.
+Käsk "read" salvestab kasutaja sisestatud väärtuse muutujasse ning käsk "echo" väljastab selle ekraanile.
 
 Skripti käivitamise tulemus:
 ![Ülesanne 13-3](screenshots/Screenshot%202026-12-09%20at%2021.46.05.png)
