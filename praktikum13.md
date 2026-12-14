@@ -69,6 +69,20 @@ done
 
 **Skripti käivitamise tulemus:**
 ![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2020.07.23.png)
+## Ülesanne 13-5
+
+Skript võtab käsurea argumendina protsessi nime ning väljastab vastavate protsesside ID-d ja nimed.
+
+```bash
+#!/bin/bash
+
+ps -A -o pid=,comm= | awk -v nimi="$1" '$2 == nimi {print $1, $2}'
+```
+
+**Skripti käivitamise tulemus:**
+
+![Ülesanne 13-5](screenshots/13-5.png)
+
 
 
 
