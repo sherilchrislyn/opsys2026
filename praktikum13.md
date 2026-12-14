@@ -51,4 +51,6 @@ Käsk `read` salvestab kasutaja sisestatud väärtuse muutujasse ning käsk `ech
 
 Skripti käivitamise tulemus:
 ![Ülesanne 13-3](screenshots/Screenshot%202026-12-09%20at%2021.46.05.png)
+## Ülesanne 13-4
+![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2019.57.28.png)
 
