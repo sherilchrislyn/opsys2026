@@ -7,7 +7,7 @@ Lõin skripti esimene.sh, mis väljastab tervituse.
 echo "Tere, tali!!"
 ```
 
-Andsin failile käivitamisõiguse käsuga "chmod 700 esimene.sh" ning käivitasin skripti käsuga `./esimene.sh`.
+Andsin failile käivitamisõiguse käsuga "chmod 700 esimene.sh" ning käivitasin skripti käsuga "./esimene.sh".
 
 ## Ülesanne 13-2
 
@@ -107,7 +107,7 @@ astenda 9 5
 
 **Skripti käivitamise tulemus:**
 
-![Ülesanne 13-6](screenshots/Screenshot%202026-12-14%20at%2020.31.52(1).png)
+![Ülesanne 13-6](screenshots/Screenshot%202026-12-14%20at%2020.31.52.png)
 
 ## Ülesanne 13-7
 
@@ -146,7 +146,7 @@ done
 
 **ShellChecki kontroll ja skripti käivitamise tulemus:**
 
-![Ülesanne 13-8](screenshots/Screenshot%202026-12-14%20at%2021.12.09(1).png)
+![Ülesanne 13-8](screenshots/Screenshot%202026-12-14%20at%2021.12.09.png)
 
 ## Ülesanne 13-9
 
@@ -154,7 +154,7 @@ Paigaldasin Ubuntu virtuaalmasinasse Ollama ning kasutasin mudelit qwen2.5-coder
 
 **Tehisintellektile esitatud küsimus ja vastus:**
 
-![Ollama küsimus ja vastus](screenshots/Screenshot%202026-12-14%20at%2021.51.03(1).png)
+![Ollama küsimus ja vastus](screenshots/Screenshot%202026-12-14%20at%2021.51.03.png)
 
 Muutsin genereeritud skripti, et see loendaks ainult faile, mitte kaustu. Kontrollisin skripti ShellCheckiga ning testisin seda tühikut sisaldava kaustanimega.
 
@@ -180,6 +180,6 @@ echo "Number of files in '$1': $file_count"
 
 **ShellChecki kontroll ja skripti käivitamise tulemus:**
 
-![Ollama küsimus ja vastus](screenshots/Screenshot%202026-12-14%20at%2021.51.03%282%29.png)
+![Ülesanne 13-9 tulemus](screenshots/Screenshot%202026-12-14%20at%2021.54.04.png)
 
 
