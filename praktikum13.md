@@ -68,7 +68,9 @@ done
 ```
 
 **Skripti käivitamise tulemus:**
+![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2020.07.23.png)
 
-![Ülesanne 13-4](screenshots/Screenshot%202026-12-14%20at%2020.07.33.png)
+
+
 
 
