@@ -81,7 +81,7 @@ ps -A -o pid=,comm= | awk -v nimi="$1" '$2 == nimi {print $1, $2}'
 
 **Skripti käivitamise tulemus:**
 
-![Ülesanne 13-5](screenshots/13-5.png)
+![Ülesanne 13-5](screenshots/Screenshot%202026-12-14%20at%2020.25.37.png)
 
 
 
